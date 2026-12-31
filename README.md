@@ -16,6 +16,30 @@
 
 > **O jogo não vem junto.** Você precisa da sua própria cópia: jogo já com o **patch em inglês 1.10**. Guarde o seu original.
 
+## Qual versão do jogo usar
+
+O jogo é de **Neo Geo CD**, versão **japonesa**, *Shinsetsu Samurai Spirits: Bushidou Retsuden*, já com o **patch em inglês 1.10** aplicado. O disco japonês sem esse patch não serve, nem as versões de PlayStation e Saturn.
+
+| Sua cópia | Patch | Tamanho exato |
+|---|---|---|
+| **CHD** | `Samurai Shodown RPG PT-BR (CHD).xdelta` | 302.296.181 bytes |
+| **BIN/CUE**, arquivo da Track 01 | `Samurai Shodown RPG PT-BR (Track 01).xdelta` | 286.722.912 bytes |
+
+| Seu arquivo, antes do patch | MD5 | SHA-1 |
+|---|---|---|
+| CHD | `10f2840b7c7516cf3bdca4195bb8fc4b` | `94cab93f90d3fc289ef2aaa6c9e96ee88f4c7f41` |
+| Track 01 | `8415b3bf52d2d481a5ea5cfb8dcaf29b` | `239b2b6d53749a4c38bbd228b96e7e1a4ac981d3` |
+
+**Como conferir no Windows:** abra o PowerShell pelo menu Iniciar, troque o caminho pelo do seu arquivo e aperte Enter.
+
+```powershell
+Get-FileHash -Algorithm MD5 -LiteralPath "C:\Jogos\jogo.chd"
+```
+
+Compare com o MD5 da tabela. Letras maiúsculas ou minúsculas não fazem diferença. Para ver o SHA-1, troque `MD5` por `SHA1`. Basta conferir um dos dois.
+
+**O CHD não bateu?** O mesmo disco pode gerar um CHD diferente, conforme o programa que o criou. Nesse caso, use o jogo em BIN/CUE, com as faixas separadas, e o patch da Track 01.
+
 | ![](imagens/tela1.png) | ![](imagens/tela2.png) |
 |---|---|
 
@@ -33,17 +57,20 @@
 3. Em **Original file**, escolha a cópia. Em **XDelta patch**, escolha o patch certo.
 4. Clique em **Apply patch**.
 
-| Sua cópia | Patch | SHA-1 do arquivo |
+Para conferir se deu certo, o arquivo em português fica com estes códigos:
+
+| Arquivo | MD5 | SHA-1 |
 |---|---|---|
-| CHD | `Samurai Shodown RPG PT-BR (CHD).xdelta` | `94CAB93F90D3FC289EF2AAA6C9E96EE88F4C7F41` |
-| BIN/CUE | `Samurai Shodown RPG PT-BR (Track 01).xdelta` | `239B2B6D53749A4C38BBD228B96E7E1A4AC981D3` |
+| CHD | `5f9679bcb5db614820ca55c8d82d7562` | `2d9eeb714c98aa1e7061240a27bef3cec8eb1dc4` |
+| Track 01 | `83f2a0b8701159f01b4a30156d4b9dcb` | `098f28833c8c66d8708f2d2f4a2d992d247ddc2e` |
 
 No BIN/CUE, só a Track 01 muda. As outras trilhas e o `.cue` ficam como estão.
 
 ## O que já foi testado
 
 - **Patch para CHD:** aplicado no arquivo indicado acima, sem erros.
-- **Falta:** conferir de novo o patch para BIN/CUE.
+- **Patch para BIN/CUE:** aplicado na Track 01 indicada acima, sem erros.
+- **Falta:** abrir o jogo montado em BIN/CUE.
 
 Encontrou um erro? [Conte aqui](https://github.com/GuhClemente/Samurai-Shodown-RPG-NeoGeoCD-PTBR/issues), de preferência com uma foto da tela.
 
